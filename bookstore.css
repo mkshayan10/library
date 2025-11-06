@@ -1,0 +1,125 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f9f9f9;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar */
+nav {
+  background: #333;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: center;
+  animation: slideDown 0.6s ease;
+}
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Page Heading */
+h2 {
+  text-align: center;
+  margin: 25px 0;
+  color: #222;
+  font-size: 28px;
+  animation: fadeIn 1s ease;
+}
+
+/* Book list grid */
+#book-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Book Card */
+#book-list div {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+  transform: translateY(20px);
+  opacity: 0;
+  animation: fadeUp 0.7s ease forwards;
+}
+
+#book-list div:nth-child(1) { animation-delay: 0.1s; }
+#book-list div:nth-child(2) { animation-delay: 0.2s; }
+#book-list div:nth-child(3) { animation-delay: 0.3s; }
+#book-list div:nth-child(4) { animation-delay: 0.4s; }
+
+#book-list div:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+/* Book Titles */
+#book-list h3 {
+  margin: 10px 0;
+  font-size: 20px;
+  color: #333;
+}
+
+/* Book Price */
+#book-list p {
+  margin: 6px 0;
+  color: #555;
+}
+
+/* Add to Cart Button */
+#book-list button {
+  margin-top: 10px;
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+#book-list button:hover {
+  background: #0056b3;
+  transform: translateY(-2px);
+}
+
+/* 🔥 Animations */
+@keyframes fadeUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
